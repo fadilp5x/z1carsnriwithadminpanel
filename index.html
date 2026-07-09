@@ -321,15 +321,33 @@
         .footer-links a:hover { color: var(--text-primary); }
         .copyright { text-align: center; color: var(--text-secondary); font-size: 0.85rem; padding-top: 2rem; border-top: 1px solid var(--border-color); }
 
+        /* --- Animations --- */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .delay-1 { transition-delay: 0.1s; }
+        .delay-2 { transition-delay: 0.2s; }
+        .delay-3 { transition-delay: 0.3s; }
+
         /* --- Responsive --- */
         @media (max-width: 768px) {
-            .hero h1 { font-size: 2.5rem; }
-            .hero p { font-size: 1.1rem; }
+            .hero { padding: 4rem 1rem 2rem; }
+            .hero h1 { font-size: 2.2rem; }
+            .hero p { font-size: 1rem; margin-bottom: 2rem; }
             .nav-links { display: none; }
             .header-actions .contact-number { display: none; }
-            .inquiry-form { flex-direction: column; align-items: stretch; margin-top: -2rem; margin-left: 1rem; margin-right: 1rem; }
+            .inquiry-form { flex-direction: column; align-items: stretch; margin-top: 1rem; margin-left: 0; margin-right: 0; padding: 1.5rem; gap: 1rem; }
             .trust-badges { gap: 1.5rem; flex-direction: column; align-items: flex-start; padding-left: 1rem; }
-            .filter-bar { flex-direction: column; }
+            .filter-bar { flex-direction: column; width: 100%; }
+            .filter-bar input, .filter-bar select { width: 100%; }
+            .fleet-grid { grid-template-columns: 1fr; }
+            .test-grid { grid-template-columns: 1fr; }
         }
 
         .loading { grid-column: 1 / -1; text-align: center; padding: 4rem; color: var(--text-secondary); }
@@ -368,15 +386,15 @@
     <!-- Hero Section -->
     <section class="hero">
         <div class="container">
-            <h1>Premium driver-driven<br>rentals in Kerala.</h1>
-            <p>Impeccable fleet, professional drivers, and absolute peace of mind for NRIs.</p>
+            <h1 class="fade-in-up">Premium driver-driven<br>rentals in Kerala.</h1>
+            <p class="fade-in-up delay-1">Impeccable fleet, professional drivers, and absolute peace of mind for NRIs.</p>
 
-            <div class="hero-image-wrapper">
+            <div class="hero-image-wrapper fade-in-up delay-2">
                 <img src="https://i.ibb.co/m5tLzmgj/DEF-110-26-MY-EXTERIOR-25052025-01.webp" alt="Premium Car Rental Kerala" loading="lazy">
             </div>
 
             <!-- Lead Capture Form -->
-            <form class="inquiry-form" onsubmit="event.preventDefault(); window.open('https://wa.me/919645822192?text=Hi! I am inquiring about ' + document.getElementById('q-car').value + ' for ' + document.getElementById('q-dates').value + '. My name is ' + document.getElementById('q-name').value, '_blank');">
+            <form class="inquiry-form fade-in-up delay-3" onsubmit="event.preventDefault(); window.open('https://wa.me/919645822192?text=Hi! I am inquiring about ' + document.getElementById('q-car').value + ' for ' + document.getElementById('q-dates').value + '. My name is ' + document.getElementById('q-name').value, '_blank');">
                 <div class="form-group">
                     <label>Your Name</label>
                     <input type="text" id="q-name" placeholder="John Doe" required>
@@ -405,15 +423,15 @@
     <section class="trust-section">
         <div class="container">
             <div class="trust-badges">
-                <div class="trust-badge">
+                <div class="trust-badge fade-in-up">
                     <i class="fas fa-shield-check" style="font-family: 'Font Awesome 6 Free'; font-weight: 900;">&#xf3ed;</i>
                     <span>Verified Professional Drivers</span>
                 </div>
-                <div class="trust-badge">
+                <div class="trust-badge fade-in-up delay-1">
                     <i class="fas fa-sparkles" style="font-family: 'Font Awesome 6 Free'; font-weight: 900;">&#xe5d7;</i>
                     <span>Immaculate Fleet</span>
                 </div>
-                <div class="trust-badge">
+                <div class="trust-badge fade-in-up delay-2">
                     <i class="fas fa-money-bill-wave" style="font-family: 'Font Awesome 6 Free'; font-weight: 900;">&#xf53a;</i>
                     <span>Transparent Pricing</span>
                 </div>
@@ -424,12 +442,12 @@
     <!-- Fleet Section -->
     <section class="fleet-section" id="fleet-section">
         <div class="container">
-            <div class="section-title">
+            <div class="section-title fade-in-up">
                 <h2>Our Fleet</h2>
                 <p>Choose from our meticulously maintained premium vehicles.</p>
             </div>
 
-            <div class="filter-bar">
+            <div class="filter-bar fade-in-up delay-1">
                 <input type="text" id="search-input" placeholder="Search models...">
                 <select id="brand-filter">
                     <option value="">All Brands</option>
@@ -455,12 +473,12 @@
     <!-- Testimonials -->
     <section class="testimonials">
         <div class="container">
-            <div class="section-title">
+            <div class="section-title fade-in-up">
                 <h2>Trusted by NRIs</h2>
                 <p>Hear from our satisfied clients across the GCC.</p>
             </div>
             <div class="test-grid">
-                <div class="test-card">
+                <div class="test-card fade-in-up delay-1">
                     <p>"The driver was extremely professional. Knew all the routes. The car was spotless. Feels just like the service in Dubai."</p>
                     <div class="test-author">
                         <div class="test-author-info">
@@ -469,7 +487,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="test-card">
+                <div class="test-card fade-in-up delay-2">
                     <p>"My family loved the Innova Crysta. The driver was very polite with my parents and helped with luggage at the airport."</p>
                     <div class="test-author">
                         <div class="test-author-info">
@@ -563,7 +581,7 @@
                     const whatsappMsg = encodeURIComponent(`Hi Z1Cars, I am interested in booking the ${vehicle.name}.`);
 
                     const card = document.createElement('div');
-                    card.className = 'vehicle-card';
+                    card.className = 'vehicle-card fade-in-up';
                     card.innerHTML = `
                         <div class="vehicle-image">
                             <img src="${vehicle.image}" alt="${vehicle.name}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=1000&auto=format&fit=crop'">
@@ -579,6 +597,9 @@
                         </div>
                     `;
                     vehiclesGrid.appendChild(card);
+                    setTimeout(() => {
+                        if (typeof window.observer !== 'undefined') window.observer.observe(card);
+                    }, 50);
                 });
             }
 
@@ -606,6 +627,24 @@
             typeFilter.addEventListener('change', filterVehicles);
 
             fetchAllVehicles();
+
+            // Intersection Observer for scroll animations
+            window.observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            window.observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, window.observerOptions);
+
+            document.querySelectorAll('.fade-in-up').forEach(el => window.observer.observe(el));
 
             // WebMCP: Expose site tools to AI agents via the browser
             if (navigator.modelContext && navigator.modelContext.provideContext) {
