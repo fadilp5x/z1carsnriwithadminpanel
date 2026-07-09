@@ -4,53 +4,103 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Z1CARS | Premium Driver-Driven Car Rentals in Kerala</title>
-    <meta name="description" content="Luxury driver-driven car rentals in Kerala tailored for UAE/GCC NRIs. Experience premium service with our Range Rover, BMW, and Mercedes fleet.">
-    <meta name="keywords" content="driver car rental kerala, luxury car rental kochi, nri car rental, wedding car kerala, airport pickup kochi">
-    
+    <meta name="description" content="Premium driver-driven car rentals in Kerala tailored for UAE/GCC NRIs. Experience luxury service with our Range Rover, BMW, and Mercedes fleet. Trusted, professional, and reliable.">
+    <meta name="keywords" content="driver car rental kerala, luxury car rental kochi, nri car rental, wedding car kerala, airport pickup kochi, rent a car with driver kerala, premium car rental">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Z1CARS | Premium Driver-Driven Car Rentals in Kerala">
+    <meta property="og:description" content="Impeccable fleet, professional drivers, and absolute peace of mind for NRIs visiting Kerala.">
+    <meta property="og:image" content="https://i.ibb.co/m5tLzmgj/DEF-110-26-MY-EXTERIOR-25052025-01.webp">
+    <meta property="og:url" content="https://z1cars.in/">
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Z1CARS | Premium Driver-Driven Car Rentals in Kerala">
+    <meta name="twitter:description" content="Impeccable fleet, professional drivers, and absolute peace of mind for NRIs visiting Kerala.">
+    <meta name="twitter:image" content="https://i.ibb.co/m5tLzmgj/DEF-110-26-MY-EXTERIOR-25052025-01.webp">
+
     <!-- Fonts & Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
     <!-- Supabase -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    
-    <!-- Favicon -->
+
+    <!-- Google tag (gtag.js) - Placeholder -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CarRental",
+      "name": "Z1CARS",
+      "image": "https://z1cars.in/logo.png",
+      "@id": "https://z1cars.in/",
+      "url": "https://z1cars.in/",
+      "telephone": "+919645822192",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kochi",
+        "addressRegion": "Kerala",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 9.931233,
+        "longitude": 76.267303
+      },
+      "priceRange": "₹₹₹",
+      "description": "Premium Driver-Driven Car Rentals in Kerala for NRIs.",
+      "areaServed": "Kerala"
+    }
+    </script>
+
     <link rel="icon" type="image/x-icon" href="/favicon/favicon.ico">
     <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
     <link rel="manifest" href="/favicon/site.webmanifest">
-    <meta name="theme-color" content="#0F1115">
+    <meta name="theme-color" content="#ffffff">
 
     <style>
-        /* --- Desert Luxe Color Palette --- */
+        /* Apple-like Minimalist Palette */
         :root {
-            --bg-cream: #F9F6F1;
-            --text-dark: #1A1A1A;
-            --text-grey: #4A4A4A;
-            --gold-primary: #B99768;
-            --gold-hover: #A4865A;
-            --black-luxury: #0F1115;
-            --white: #FFFFFF;
-            --border-light: #E5E5E5;
-        }
-        
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        
-        body {
-            font-family: 'Montserrat', sans-serif;
-            background-color: var(--bg-cream);
-            color: var(--text-dark);
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
-        
-        h1, h2, h3, h4 {
-            font-family: 'Playfair Display', serif;
-            color: var(--black-luxury);
+            --bg-main: #ffffff;
+            --bg-secondary: #f5f5f7;
+            --text-primary: #1d1d1f;
+            --text-secondary: #86868b;
+            --accent-blue: #0066cc;
+            --accent-hover: #0077ed;
+            --black: #000000;
+            --white: #ffffff;
+            --border-color: #d2d2d7;
+            --success: #34c759;
+            --radius-lg: 18px;
+            --radius-md: 12px;
+            --radius-sm: 8px;
         }
 
-        a { text-decoration: none; transition: all 0.3s ease; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+            line-height: 1.47059;
+            letter-spacing: -0.022em;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 { font-weight: 600; color: var(--text-primary); }
+        a { text-decoration: none; color: inherit; transition: all 0.2s ease; }
         ul { list-style: none; }
-        
+
         .container {
             max-width: 1200px;
             margin: 0 auto;
@@ -62,432 +112,246 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            padding: 1rem 2rem;
-            border-radius: 4px;
-            font-weight: 600;
+            padding: 0.8rem 1.8rem;
+            border-radius: 980px;
+            font-weight: 500;
             font-size: 1rem;
             cursor: pointer;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .btn-gold {
-            background: var(--gold-primary);
-            color: var(--white);
-            border: 1px solid var(--gold-primary);
-        }
-        
-        .btn-gold:hover {
-            background: var(--gold-hover);
-            border-color: var(--gold-hover);
-            transform: translateY(-2px);
-        }
-
-        .btn-outline {
-            background: transparent;
-            color: var(--white);
-            border: 1px solid var(--white);
-        }
-
-        .btn-outline:hover {
-            background: var(--white);
-            color: var(--black-luxury);
-        }
-
-        .btn-whatsapp {
-            background: #25D366;
-            color: var(--white);
+            transition: all 0.3s ease;
             border: none;
         }
-        
-        .btn-whatsapp:hover { background: #1ebc57; }
+
+        .btn-primary { background: var(--text-primary); color: var(--white); }
+        .btn-primary:hover { background: #333336; transform: scale(1.02); }
+
+        .btn-secondary { background: var(--bg-secondary); color: var(--text-primary); }
+        .btn-secondary:hover { background: #e8e8ed; }
+
+        .btn-blue { background: var(--accent-blue); color: var(--white); }
+        .btn-blue:hover { background: var(--accent-hover); transform: scale(1.02); }
+
+        .btn-whatsapp { background: var(--success); color: var(--white); }
+        .btn-whatsapp:hover { background: #32b353; transform: scale(1.02); }
 
         /* --- Header --- */
         .header {
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: saturate(180%) blur(20px);
+            -webkit-backdrop-filter: saturate(180%) blur(20px);
             padding: 1rem 0;
             position: sticky;
             top: 0;
             z-index: 1000;
-            border-bottom: 1px solid var(--border-light);
-            transition: all 0.3s;
-        }
-        
-        .header.scrolled { box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
-
-        .nav-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
         }
 
-        .logo img { height: 50px; }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; }
+        .logo img { height: 40px; }
 
-        .nav-links { display: flex; gap: 2.5rem; }
-        .nav-links a {
-            color: var(--text-dark);
-            font-weight: 500;
-            font-size: 0.95rem;
-            position: relative;
-        }
-        
-        .nav-links a::after {
-            content: '';
-            position: absolute;
-            width: 0;
-            height: 2px;
-            bottom: -5px;
-            left: 0;
-            background-color: var(--gold-primary);
-            transition: width 0.3s;
-        }
-        
-        .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a { font-size: 0.9rem; font-weight: 400; color: var(--text-primary); opacity: 0.8; }
+        .nav-links a:hover, .nav-links a.active { opacity: 1; }
 
-        .header-actions { display: flex; align-items: center; gap: 1.5rem; }
-        .contact-number { 
-            font-weight: 600; 
-            color: var(--text-dark); 
-            display: flex; 
-            align-items: center; 
-            gap: 0.5rem;
-        }
-        .contact-number i { color: var(--gold-primary); }
+        .header-actions { display: flex; align-items: center; gap: 1rem; }
+        .contact-number { font-weight: 500; font-size: 0.9rem; display: flex; align-items: center; gap: 0.4rem; opacity: 0.9; }
 
         /* --- Hero Section --- */
         .hero {
-            height: 90vh;
-            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.4)), url('https://i.ibb.co/m5tLzmgj/DEF-110-26-MY-EXTERIOR-25052025-01.webp');
-            background-size: cover;
-            background-position: center;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            position: relative;
+            padding: 6rem 1rem 4rem;
             text-align: center;
-            color: var(--white);
-            padding: 0 1rem;
+            background-color: var(--bg-main);
+            overflow: hidden;
         }
 
-        .hero-content { max-width: 900px; animation: fadeInUp 1s ease-out; }
-        .hero-label {
-            color: var(--gold-primary);
-            font-weight: 600;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 1rem;
+        .hero h1 { font-size: 4rem; font-weight: 700; letter-spacing: -0.04em; margin-bottom: 1rem; line-height: 1.1; }
+        .hero p { font-size: 1.5rem; color: var(--text-secondary); max-width: 700px; margin: 0 auto 3rem; font-weight: 400; }
+
+        .hero-image-wrapper {
+            max-width: 1000px;
+            margin: 0 auto;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .hero-image-wrapper img {
+            width: 100%;
             display: block;
-            font-size: 0.9rem;
-        }
-        
-        .hero h1 {
-            font-size: 3.5rem;
-            margin-bottom: 1.5rem;
-            line-height: 1.2;
-        }
-        
-        .hero p {
-            font-size: 1.2rem;
-            margin-bottom: 2.5rem;
-            color: rgba(255, 255, 255, 0.9);
-            font-weight: 300;
+            object-fit: cover;
         }
 
-        .hero-buttons {
-            display: flex;
-            gap: 1rem;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        /* --- Advanced Filter Section (Super Portal) --- */
-        .filter-section {
-            background: var(--white);
+        /* Inquiry Form Overlay */
+        .inquiry-form {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: var(--radius-md);
             padding: 2rem;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            max-width: 800px;
+            margin: -4rem auto 0;
             position: relative;
             z-index: 10;
-            margin-top: -4rem; /* Overlap hero */
-            border-radius: 8px;
-            border-top: 4px solid var(--gold-primary);
-        }
-
-        .filter-header {
-            text-align: center;
-            margin-bottom: 1.5rem;
-        }
-        .filter-header h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
-        .filter-header p { color: var(--text-grey); font-size: 0.9rem; }
-
-        .filter-container {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            border: 1px solid rgba(0,0,0,0.05);
             display: flex;
             gap: 1rem;
             flex-wrap: wrap;
-            align-items: center;
-            justify-content: center;
+            align-items: flex-end;
+            text-align: left;
         }
-
-        .filter-group { flex: 1; min-width: 200px; }
-        .filter-group select, .filter-group input {
+        .form-group { flex: 1; min-width: 150px; display: flex; flex-direction: column; gap: 0.5rem; }
+        .form-group label { font-size: 0.8rem; font-weight: 500; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.5px; }
+        .form-group input, .form-group select {
             width: 100%;
-            padding: 1rem 1.2rem;
-            border: 1px solid var(--border-light);
-            border-radius: 4px;
+            padding: 0.8rem 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            font-family: inherit;
             font-size: 0.95rem;
-            font-family: 'Montserrat', sans-serif;
-            background-color: #fcfcfc;
-            color: var(--text-dark);
-            transition: all 0.3s;
+            background: var(--bg-main);
+            color: var(--text-primary);
         }
-        .filter-group select:focus, .filter-group input:focus {
+        .form-group input:focus, .form-group select:focus {
             outline: none;
-            border-color: var(--gold-primary);
-            box-shadow: 0 0 0 3px rgba(185, 151, 104, 0.1);
+            border-color: var(--accent-blue);
+            box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.2);
         }
 
-        .btn-reset {
-            padding: 1rem 1.5rem;
-            background: var(--black-luxury);
-            color: var(--white);
-            border: none;
-            border-radius: 4px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: 0.3s;
-            text-transform: uppercase;
-            font-size: 0.85rem;
-            letter-spacing: 1px;
+        /* --- Trust Badges --- */
+        .trust-section {
+            padding: 3rem 0;
+            border-bottom: 1px solid var(--border-color);
+            background: var(--bg-main);
         }
-        .btn-reset:hover { background: var(--gold-primary); }
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 4rem;
+            flex-wrap: wrap;
+        }
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            color: var(--text-secondary);
+        }
+        .trust-badge i { font-size: 1.5rem; color: var(--text-primary); }
+        .trust-badge span { font-weight: 500; font-size: 0.95rem; color: var(--text-primary); }
 
-        /* --- Fleet Section --- */
-        .fleet { padding: 4rem 0 6rem; background: var(--bg-cream); }
-        .section-header { text-align: center; margin-bottom: 3rem; }
-        .section-header h2 { font-size: 2.5rem; margin-bottom: 1rem; }
-        .section-header p { color: var(--text-grey); max-width: 600px; margin: 0 auto; }
+        /* --- Filter / Fleet --- */
+        .fleet-section {
+            padding: 5rem 0;
+            background-color: var(--bg-secondary);
+        }
+        .section-title { text-align: center; margin-bottom: 3rem; }
+        .section-title h2 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        .section-title p { color: var(--text-secondary); font-size: 1.1rem; }
+
+        .filter-bar {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .filter-bar input, .filter-bar select {
+            padding: 0.8rem 1.2rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            background: var(--white);
+            font-size: 0.95rem;
+            min-width: 200px;
+        }
 
         .fleet-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-            gap: 2.5rem;
-            margin-top: 2rem;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
         }
 
         .vehicle-card {
             background: var(--white);
-            border-radius: 8px;
+            border-radius: var(--radius-lg);
             overflow: hidden;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.03);
-            transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            border: 1px solid var(--border-light);
-        }
-
-        .vehicle-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); border-color: var(--gold-primary); }
-
-        .driver-badge {
-            position: absolute;
-            top: 15px;
-            left: 15px;
-            background: var(--black-luxury);
-            color: var(--gold-primary);
-            padding: 0.4rem 0.8rem;
-            font-size: 0.75rem;
-            font-weight: 600;
-            border-radius: 4px;
-            z-index: 2;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
-        }
-
-        .vehicle-image { height: 240px; overflow: hidden; position: relative; background-color: #f0f0f0; }
-        .vehicle-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
-        .vehicle-card:hover .vehicle-image img { transform: scale(1.08); }
-
-        .vehicle-info { padding: 1.5rem; flex-grow: 1; display: flex; flex-direction: column; }
-        .vehicle-title { font-size: 1.5rem; margin-bottom: 0.5rem; font-family: 'Playfair Display', serif; }
-        
-        .vehicle-specs { 
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 0.5rem;
-            color: var(--text-grey); 
-            font-size: 0.85rem; 
-            margin-bottom: 1.5rem; 
-            border-top: 1px solid var(--border-light);
-            border-bottom: 1px solid var(--border-light);
-            padding: 1rem 0;
-            text-align: center;
-        }
-        
-        .spec-item { display: flex; flex-direction: column; align-items: center; gap: 4px; }
-        .spec-item i { color: var(--gold-primary); font-size: 1rem; }
-        
-        .price-tag {
-            font-size: 1.3rem;
-            font-weight: 700;
-            color: var(--black-luxury);
-            display: flex;
-            flex-direction: column;
-            margin-bottom: 1.5rem;
-        }
-        
-        .price-sub { font-size: 0.8rem; font-weight: 400; color: var(--text-grey); display: flex; align-items: center; gap: 5px; }
-        .price-sub i { color: var(--gold-primary); }
-
-        .vehicle-actions {
-            display: grid;
-            grid-template-columns: 2fr 1fr;
-            gap: 10px;
-            margin-top: auto;
-        }
-
-        .btn-card {
-            padding: 0.8rem;
-            font-size: 0.95rem;
-            text-align: center;
-            border-radius: 4px;
-            font-weight: 600;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-        }
-        .btn-card-primary { background: var(--white); color: var(--text-dark); border: 1px solid var(--border-light); }
-        .btn-card-primary:hover { background: var(--text-dark); color: var(--white); border-color: var(--text-dark); }
-        
-        .btn-card-whatsapp { background: #25D366; color: var(--white); box-shadow: 0 4px 10px rgba(37, 211, 102, 0.2); }
-        .btn-card-whatsapp:hover { background: #1ebc57; box-shadow: 0 6px 15px rgba(37, 211, 102, 0.3); transform: translateY(-2px); }
-
-        /* --- Features Section --- */
-        .features { padding: 5rem 0; background: var(--white); }
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-        }
-
-        .feature-card {
-            padding: 2.5rem 2rem;
-            text-align: center;
-            border: 1px solid var(--border-light);
-            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
             transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(0,0,0,0.02);
         }
-
-        .feature-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-            border-color: var(--gold-primary);
+        .vehicle-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
         }
+        .vehicle-image { height: 220px; overflow: hidden; background: var(--bg-secondary); }
+        .vehicle-image img { width: 100%; height: 100%; object-fit: cover; }
 
-        .feature-icon {
-            font-size: 2.5rem;
-            color: var(--gold-primary);
-            margin-bottom: 1.5rem;
-        }
+        .vehicle-info { padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1; }
+        .vehicle-title { font-size: 1.2rem; margin-bottom: 0.5rem; font-weight: 600; }
+        .vehicle-type { color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.5px; }
 
-        .feature-card h3 { font-size: 1.25rem; margin-bottom: 1rem; font-family: 'Montserrat', sans-serif; }
-        .feature-card p { color: var(--text-grey); font-size: 0.95rem; }
+        .price-tag { font-size: 1.2rem; font-weight: 600; margin-bottom: 1.5rem; }
+        .price-tag span { font-size: 0.85rem; color: var(--text-secondary); font-weight: 400; }
+
+        .vehicle-actions { display: flex; gap: 0.5rem; margin-top: auto; }
+        .btn-card { flex: 1; padding: 0.7rem; text-align: center; border-radius: var(--radius-sm); font-weight: 500; font-size: 0.9rem; cursor: pointer; }
+        .btn-card-outline { border: 1px solid var(--border-color); color: var(--text-primary); }
+        .btn-card-outline:hover { background: var(--bg-secondary); }
+        .btn-card-primary { background: var(--text-primary); color: var(--white); }
+        .btn-card-primary:hover { background: #333; }
 
         /* --- Testimonials --- */
-        .testimonials { padding: 5rem 0; background: var(--white); border-top: 1px solid var(--border-light); }
-        .testimonial-card {
-            background: var(--bg-cream);
+        .testimonials { padding: 5rem 0; background: var(--white); }
+        .test-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .test-card {
             padding: 2rem;
-            border-radius: 8px;
-            border-left: 4px solid var(--gold-primary);
+            background: var(--bg-secondary);
+            border-radius: var(--radius-lg);
         }
-        .stars { color: var(--gold-primary); margin-bottom: 1rem; }
-        .quote { font-style: italic; color: var(--text-grey); margin-bottom: 1.5rem; font-size: 1rem; }
-        .client-info h4 { font-size: 1rem; font-family: 'Montserrat', sans-serif; font-weight: 700; margin-bottom: 0; }
-        .client-info span { font-size: 0.85rem; color: var(--text-grey); }
+        .test-card p { font-size: 1.05rem; margin-bottom: 1.5rem; line-height: 1.6; }
+        .test-author { display: flex; align-items: center; gap: 1rem; }
+        .test-author-info h4 { font-size: 0.95rem; margin: 0; }
+        .test-author-info span { font-size: 0.85rem; color: var(--text-secondary); }
 
         /* --- Footer --- */
-        .footer { background: var(--black-luxury); color: var(--white); padding: 4rem 0 1rem; }
-        .footer-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 3rem;
-            margin-bottom: 3rem;
-        }
-        .footer h3 { color: var(--gold-primary); margin-bottom: 1.5rem; font-size: 1.2rem; }
-        .footer-links a { color: #aaa; display: block; margin-bottom: 0.8rem; }
-        .footer-links a:hover { color: var(--gold-primary); padding-left: 5px; }
-        .copyright { text-align: center; color: #666; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; font-size: 0.9rem; }
+        .footer { background: var(--bg-secondary); padding: 4rem 0 2rem; border-top: 1px solid var(--border-color); }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 3rem; margin-bottom: 3rem; }
+        .footer h3 { font-size: 1rem; margin-bottom: 1rem; }
+        .footer-links a { display: block; color: var(--text-secondary); margin-bottom: 0.5rem; font-size: 0.9rem; }
+        .footer-links a:hover { color: var(--text-primary); }
+        .copyright { text-align: center; color: var(--text-secondary); font-size: 0.85rem; padding-top: 2rem; border-top: 1px solid var(--border-color); }
 
-        /* --- Floating WhatsApp --- */
-        .whatsapp-float {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            background: #25D366;
-            color: white;
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2rem;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-            z-index: 1000;
-            transition: all 0.3s;
+        /* --- Animations --- */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
         }
-        .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 16px rgba(0,0,0,0.3); }
-
-        /* --- Mobile Sticky Footer --- */
-        .mobile-sticky-footer {
-            display: none;
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            background: var(--white);
-            padding: 10px;
-            box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
-            z-index: 999;
-            justify-content: space-between;
-            gap: 10px;
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
         }
-        .mobile-btn {
-            flex: 1;
-            padding: 12px;
-            text-align: center;
-            border-radius: 4px;
-            font-weight: 600;
-            font-size: 0.9rem;
-        }
-
-        /* --- Dev Footer --- */
-        .dev-footer { background-color: #1f2937; color: white; padding: 2rem 1rem; text-align: center; margin-top: 2rem; }
-        .dev-footer h3 { font-size: 1.2rem; color: white; margin-bottom: 1rem; font-family: 'Montserrat'; }
-        .dev-btn { background: linear-gradient(to right, #fde68a, #f59e0b); color: #000; padding: 0.5rem 1.5rem; border-radius: 4px; font-weight: bold; }
+        .delay-1 { transition-delay: 0.1s; }
+        .delay-2 { transition-delay: 0.2s; }
+        .delay-3 { transition-delay: 0.3s; }
 
         /* --- Responsive --- */
         @media (max-width: 768px) {
-            .nav-links { display: none; }
-            .header-actions { display: none; }
+            .hero { padding: 4rem 1rem 2rem; }
             .hero h1 { font-size: 2.2rem; }
-            .mobile-sticky-footer { display: flex; }
-            .whatsapp-float { bottom: 80px; } /* Move up to clear footer */
-            .contact-number { display: none; }
-            .filter-section { margin-top: 0; border-radius: 0; }
+            .hero p { font-size: 1rem; margin-bottom: 2rem; }
+            .nav-links { display: none; }
+            .header-actions .contact-number { display: none; }
+            .inquiry-form { flex-direction: column; align-items: stretch; margin-top: 1rem; margin-left: 0; margin-right: 0; padding: 1.5rem; gap: 1rem; }
+            .trust-badges { gap: 1.5rem; flex-direction: column; align-items: flex-start; padding-left: 1rem; }
+            .filter-bar { flex-direction: column; width: 100%; }
+            .filter-bar input, .filter-bar select { width: 100%; }
             .fleet-grid { grid-template-columns: 1fr; }
+            .test-grid { grid-template-columns: 1fr; }
         }
 
-        @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        
-        .loading { grid-column: 1 / -1; text-align: center; padding: 4rem; color: var(--text-grey); font-style: italic; }
-        .error { grid-column: 1 / -1; text-align: center; padding: 4rem; color: #e74c3c; }
-        .no-results { grid-column: 1 / -1; text-align: center; padding: 4rem; color: var(--text-grey); }
+        .loading { grid-column: 1 / -1; text-align: center; padding: 4rem; color: var(--text-secondary); }
+        .error { grid-column: 1 / -1; text-align: center; padding: 4rem; color: #ff3b30; }
     </style>
 </head>
 <body>
@@ -498,23 +362,22 @@
             <a href="index.html" class="logo">
                 <img src="https://z1cars.in/logorembg.png" alt="Z1CARS Logo">
             </a>
-            
+
             <nav>
                 <ul class="nav-links">
                     <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="#fleet-section">Our Fleet</a></li>
-                    <li><a href="services.html">Driver Services</a></li>
-                    <li><a href="book.html">Reservation</a></li>
+                    <li><a href="#fleet-section">Fleet</a></li>
+                    <li><a href="services.html">Services</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
 
             <div class="header-actions">
                 <a href="tel:+919645822192" class="contact-number">
-                    <i class="fas fa-phone-alt"></i> +91 96458 22192
+                    <i class="fas fa-phone-alt"></i> 96458 22192
                 </a>
-                <a href="https://wa.me/919645822192?text=Hi%20Z1Cars%2C%20I%20am%20looking%20for%20a%20premium%20driver-driven%20car." class="btn btn-gold">
-                    <i class="fab fa-whatsapp" style="margin-right: 8px;"></i> Quick Book
+                <a href="https://wa.me/919645822192?text=Hi%20Z1Cars" class="btn btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.9rem;">
+                    Book Now
                 </a>
             </div>
         </div>
@@ -522,101 +385,87 @@
 
     <!-- Hero Section -->
     <section class="hero">
-        <div class="hero-content">
-            <span class="hero-label">Gulf Standards. Kerala Roads.</span>
-            <h1>Your Premium <br>Driver-Driven Experience</h1>
-            <p>Arrive in Kerala with style. Impeccable fleet, professional uniformed drivers, and absolute peace of mind for our NRI guests.</p>
-            <div class="hero-buttons">
-                <a href="https://wa.me/919645822192?text=Hi%20Z1Cars%2C%20I%20want%20to%20book%20a%20car%20for%20my%20Kerala%20visit." class="btn btn-gold">
-                    <i class="fab fa-whatsapp" style="margin-right: 8px;"></i> Book via WhatsApp
-                </a>
-                <a href="#fleet-section" class="btn btn-outline">Explore Fleet</a>
-            </div>
-        </div>
-    </section>
+        <div class="container">
+            <h1 class="fade-in-up">Premium driver-driven<br>rentals in Kerala.</h1>
+            <p class="fade-in-up delay-1">Impeccable fleet, professional drivers, and absolute peace of mind for NRIs.</p>
 
-    <!-- Super Portal: Filter Section -->
-    <div class="container">
-        <div class="filter-section">
-            <div class="filter-header">
-                <h3>Find Your Perfect Ride</h3>
-                <p>Browse our complete inventory of luxury vehicles available for rent with driver.</p>
+            <div class="hero-image-wrapper fade-in-up delay-2">
+                <img src="https://i.ibb.co/m5tLzmgj/DEF-110-26-MY-EXTERIOR-25052025-01.webp" alt="Premium Car Rental Kerala" loading="lazy">
             </div>
-            <div class="filter-container">
-                <div class="filter-group">
-                    <input type="text" id="search-input" placeholder="Search (e.g. Range Rover, SUV)">
+
+            <!-- Lead Capture Form -->
+            <form class="inquiry-form fade-in-up delay-3" onsubmit="event.preventDefault(); window.open('https://wa.me/919645822192?text=Hi! I am inquiring about ' + document.getElementById('q-car').value + ' for ' + document.getElementById('q-dates').value + '. My name is ' + document.getElementById('q-name').value, '_blank');">
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" id="q-name" placeholder="John Doe" required>
                 </div>
-                <div class="filter-group">
-                    <select id="brand-filter">
-                        <option value="">All Brands</option>
+                <div class="form-group">
+                    <label>Preferred Car</label>
+                    <select id="q-car">
+                        <option value="Any Premium SUV">Any Premium SUV</option>
                         <option value="Range Rover">Range Rover</option>
-                        <option value="BMW">BMW</option>
-                        <option value="Mercedes">Mercedes</option>
-                        <option value="Audi">Audi</option>
-                        <option value="Toyota">Toyota</option>
-                        <option value="Porsche">Porsche</option>
+                        <option value="BMW / Mercedes">BMW / Mercedes</option>
+                        <option value="Innova Crysta">Innova Crysta</option>
                     </select>
                 </div>
-                <div class="filter-group">
-                    <select id="type-filter">
-                        <option value="">All Types</option>
-                        <option value="SUV">SUV</option>
-                        <option value="Sedan">Sedan</option>
-                        <option value="Compact">Compact</option>
-                    </select>
+                <div class="form-group">
+                    <label>Travel Dates</label>
+                    <input type="text" id="q-dates" placeholder="e.g. Dec 10 - Dec 20" required>
                 </div>
-                <div class="filter-group">
-                    <select id="price-filter">
-                        <option value="">All Prices</option>
-                        <option value="0-20000">Under ₹20,000</option>
-                        <option value="20000-50000">₹20,000 - ₹50,000</option>
-                        <option value="50000-100000">₹50,000 - ₹1,00,000</option>
-                        <option value="100000">Above ₹1,00,000</option>
-                    </select>
+                <div class="form-group" style="flex: 0 0 auto;">
+                    <button type="submit" class="btn btn-blue" style="width: 100%; border-radius: var(--radius-sm); padding: 0.8rem 1.5rem;">Request Quote</button>
                 </div>
-                <button id="reset-filters" class="btn-reset">Reset</button>
-            </div>
+            </form>
         </div>
-    </div>
+    </section>
 
-    <!-- Fleet Section (Super Portal Dynamic) -->
-    <section class="fleet" id="fleet-section">
+    <!-- Trust Badges -->
+    <section class="trust-section">
         <div class="container">
-            <div class="fleet-grid" id="vehicles-grid">
-                <!-- Javascript will populate this with ALL vehicles -->
-                <div class="loading"><i class="fas fa-spinner fa-spin"></i> Loading premium fleet...</div>
+            <div class="trust-badges">
+                <div class="trust-badge fade-in-up">
+                    <i class="fas fa-shield-check" style="font-family: 'Font Awesome 6 Free'; font-weight: 900;">&#xf3ed;</i>
+                    <span>Verified Professional Drivers</span>
+                </div>
+                <div class="trust-badge fade-in-up delay-1">
+                    <i class="fas fa-sparkles" style="font-family: 'Font Awesome 6 Free'; font-weight: 900;">&#xe5d7;</i>
+                    <span>Immaculate Fleet</span>
+                </div>
+                <div class="trust-badge fade-in-up delay-2">
+                    <i class="fas fa-money-bill-wave" style="font-family: 'Font Awesome 6 Free'; font-weight: 900;">&#xf53a;</i>
+                    <span>Transparent Pricing</span>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Features / Value Prop -->
-    <section class="features">
+    <!-- Fleet Section -->
+    <section class="fleet-section" id="fleet-section">
         <div class="container">
-            <div class="section-header">
-                <h2>The Driver Advantage</h2>
-                <p>We understand the quality you expect. No self-drive risks, no navigation hassles. Just pure luxury.</p>
+            <div class="section-title fade-in-up">
+                <h2>Our Fleet</h2>
+                <p>Choose from our meticulously maintained premium vehicles.</p>
             </div>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <i class="fas fa-user-tie feature-icon"></i>
-                    <h3>Professional Drivers</h3>
-                    <p>Experienced, uniformed, and English/Arabic speaking drivers who prioritize your safety and comfort above all.</p>
-                </div>
-                <div class="feature-card">
-                    <i class="fas fa-gem feature-icon"></i>
-                    <h3>Immaculate Fleet</h3>
-                    <p>Every vehicle is thoroughly cleaned, sanitized, and maintained to showroom standards before your arrival.</p>
-                </div>
-                <div class="feature-card">
-                    <i class="fas fa-clock feature-icon"></i>
-                    <h3>Punctual Service</h3>
-                    <p>We value your time. Guaranteed on-time airport pickups and drop-offs across Cochin, Calicut, and Trivandrum.</p>
-                </div>
-                <div class="feature-card">
-                    <i class="fas fa-shield-alt feature-icon"></i>
-                    <h3>Transparent Pricing</h3>
-                    <p>Clear daily rates including driver allowance (Bata). No hidden charges or surprises.</p>
-                </div>
+
+            <div class="filter-bar fade-in-up delay-1">
+                <input type="text" id="search-input" placeholder="Search models...">
+                <select id="brand-filter">
+                    <option value="">All Brands</option>
+                    <option value="Range Rover">Range Rover</option>
+                    <option value="BMW">BMW</option>
+                    <option value="Mercedes">Mercedes</option>
+                    <option value="Toyota">Toyota</option>
+                </select>
+                <select id="type-filter">
+                    <option value="">All Types</option>
+                    <option value="SUV">SUV</option>
+                    <option value="Sedan">Sedan</option>
+                    <option value="MUV">MUV</option>
+                </select>
+            </div>
+
+            <div class="fleet-grid" id="vehicles-grid">
+                <div class="loading">Loading premium fleet...</div>
             </div>
         </div>
     </section>
@@ -624,66 +473,40 @@
     <!-- Testimonials -->
     <section class="testimonials">
         <div class="container">
-            <div class="section-header">
+            <div class="section-title fade-in-up">
                 <h2>Trusted by NRIs</h2>
-                <p>Don't just take our word for it. Here is what our clients say about our driver service.</p>
+                <p>Hear from our satisfied clients across the GCC.</p>
             </div>
-            <div class="features-grid"> <!-- Reusing grid layout -->
-                <div class="testimonial-card">
-                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p class="quote">"The driver was extremely professional. He knew the best routes to Munnar and drove very safely. The car was spotless. Feels just like the service in Dubai."</p>
-                    <div class="client-info">
-                        <h4>Ahmed Khan</h4>
-                        <span>Dubai, UAE</span>
+            <div class="test-grid">
+                <div class="test-card fade-in-up delay-1">
+                    <p>"The driver was extremely professional. Knew all the routes. The car was spotless. Feels just like the service in Dubai."</p>
+                    <div class="test-author">
+                        <div class="test-author-info">
+                            <h4>Ahmed Khan</h4>
+                            <span>Dubai, UAE</span>
+                        </div>
                     </div>
                 </div>
-                <div class="testimonial-card">
-                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p class="quote">"My family loved the Innova Crysta. The driver was very polite with my parents and helped with all the luggage at the airport. Highly recommended for NRIs."</p>
-                    <div class="client-info">
-                        <h4>Fatima Salim</h4>
-                        <span>Abu Dhabi, UAE</span>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p class="quote">"Booked a BMW for my wedding. The driver arrived 15 mins early in a uniform. Very professional service. Thank you Z1Cars."</p>
-                    <div class="client-info">
-                        <h4>Rahul Menon</h4>
-                        <span>Doha, Qatar</span>
+                <div class="test-card fade-in-up delay-2">
+                    <p>"My family loved the Innova Crysta. The driver was very polite with my parents and helped with luggage at the airport."</p>
+                    <div class="test-author">
+                        <div class="test-author-info">
+                            <h4>Fatima Salim</h4>
+                            <span>Abu Dhabi, UAE</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Call to Action -->
-    <section class="hero" style="height: 50vh; background-image: url('https://i.ibb.co/Z6LVFjjT/chris-kursikowski-g5g-Apf-Y8gdo-unsplash.jpg');">
-        <div class="hero-content">
-            <h1>Ready for your Homecoming?</h1>
-            <p>Secure your vehicle now. Our fleet is in high demand during peak seasons.</p>
-            <a href="https://wa.me/919645822192?text=Hi%20Z1Cars%2C%20I%20am%20ready%20to%20book." class="btn btn-gold">
-                <i class="fab fa-whatsapp" style="margin-right: 8px;"></i> Chat to Reserve
-            </a>
-        </div>
-    </section>
-
-    <!-- Developer Footer -->
-    <footer id="fadils-footer" class="dev-footer">
-        <div class="container">
-            <p style="color: #9ca3af; margin-bottom: 1rem;">Your brand deserves a website this good. Enquire with Fadil Muhammed P.</p>
-            <h3>Want a high-impact website like this?</h3>
-            <a href="https://nashrawar-ai.pages.dev" target="_blank" rel="noopener noreferrer" class="dev-btn">Work with Fadil</a>
-        </div>
-    </footer>
-
-    <!-- Main Footer -->
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-grid">
                 <div>
-                    <img src="https://z1cars.in/logorembg.png" alt="Z1CARS" style="height: 60px; margin-bottom: 1rem;">
-                    <p style="color: #aaa; font-size: 0.9rem;">Kerala's premier driver-driven car rental service dedicated to NRIs. Bridging the gap between Gulf standards and Kerala roads.</p>
+                    <img src="https://z1cars.in/logorembg.png" alt="Z1CARS" style="height: 40px; margin-bottom: 1rem;">
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.5;">Kerala's premier driver-driven car rental service dedicated to NRIs.</p>
                 </div>
                 <div>
                     <h3>Quick Links</h3>
@@ -691,16 +514,14 @@
                         <a href="index.html">Home</a>
                         <a href="#fleet-section">Our Fleet</a>
                         <a href="services.html">Services</a>
-                        <a href="book.html">Booking</a>
                     </div>
                 </div>
                 <div>
-                    <h3>Contact Us</h3>
+                    <h3>Contact</h3>
                     <div class="footer-links">
-                        <a href="tel:+919645822192"><i class="fas fa-phone-alt" style="margin-right: 8px;"></i> +91 96458 22192</a>
-                        <a href="https://wa.me/919645822192"><i class="fab fa-whatsapp" style="margin-right: 8px;"></i> +91 96458 22192</a>
-                        <a href="mailto:z1cardeals@gmail.com"><i class="fas fa-envelope" style="margin-right: 8px;"></i> z1cardeals@gmail.com</a>
-                        <p style="color: #aaa; margin-top: 1rem;"><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i> Kochi, Kerala</p>
+                        <a href="tel:+919645822192">+91 96458 22192</a>
+                        <a href="https://wa.me/919645822192">WhatsApp Us</a>
+                        <a href="mailto:z1cardeals@gmail.com">z1cardeals@gmail.com</a>
                     </div>
                 </div>
             </div>
@@ -710,63 +531,29 @@
         </div>
     </footer>
 
-    <!-- Sticky Mobile Footer -->
-    <div class="mobile-sticky-footer">
-        <a href="tel:+919645822192" class="mobile-btn" style="background: var(--black-luxury); color: white;">
-            <i class="fas fa-phone-alt"></i> Call Now
-        </a>
-        <a href="https://wa.me/919645822192?text=Hi%20Z1Cars%2C%20I%20am%20interested%20in%20a%20car." class="mobile-btn" style="background: #25D366; color: white;">
-            <i class="fab fa-whatsapp"></i> WhatsApp
-        </a>
-    </div>
-
-    <!-- Floating WhatsApp -->
-    <a href="https://wa.me/919645822192?text=Hi%20Z1Cars%2C%20I%20need%20help." class="whatsapp-float" target="_blank">
-        <i class="fab fa-whatsapp"></i>
-    </a>
-
     <!-- Config & Scripts -->
     <script>
-        // EMBEDDED CONFIGURATION
         const SUPABASE_CONFIG = {
             url: 'https://gvftyxvjdhnnkgiyyaaz.supabase.co',
             key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imd2ZnR5eHZqZGhubmtnaXl5YWF6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTcwOTU5MzgsImV4cCI6MjA3MjY3MTkzOH0.aj10QULHnPMvfyLoe4usbQ4HFB1dzWqbAmwAlghFmb0'
         };
-    </script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Header Scroll Effect
-            const header = document.querySelector('.header');
-            window.addEventListener('scroll', () => {
-                if (window.scrollY > 50) {
-                    header.classList.add('scrolled');
-                } else {
-                    header.classList.remove('scrolled');
-                }
-            });
 
-            // --- Super Portal Logic: Load & Filter Vehicles ---
+        document.addEventListener('DOMContentLoaded', function() {
             const vehiclesGrid = document.getElementById('vehicles-grid');
             const searchInput = document.getElementById('search-input');
             const brandFilter = document.getElementById('brand-filter');
             const typeFilter = document.getElementById('type-filter');
-            const priceFilter = document.getElementById('price-filter');
-            const resetBtn = document.getElementById('reset-filters');
-            
+
             let allVehicles = [];
 
             async function fetchAllVehicles() {
-                // Check if Supabase config is present
-                if (typeof SUPABASE_CONFIG === 'undefined' || !SUPABASE_CONFIG.url || !SUPABASE_CONFIG.key) {
-                    vehiclesGrid.innerHTML = '<div class="error">Configuration error. Please contact admin.</div>';
+                if (!window.supabase) {
+                    vehiclesGrid.innerHTML = '<div class="error">Failed to load Supabase client.</div>';
                     return;
                 }
-
                 const supabase = window.supabase.createClient(SUPABASE_CONFIG.url, SUPABASE_CONFIG.key);
 
                 try {
-                    // Fetch ALL live vehicles ordered by custom order
-                    // REMOVED .limit(3) to show full fleet as requested
                     const { data, error } = await supabase
                         .from('vehicles')
                         .select('*')
@@ -774,14 +561,8 @@
                         .order('order', { ascending: true });
 
                     if (error) throw error;
-
                     allVehicles = data || [];
-                    
-                    if (allVehicles.length > 0) {
-                        displayVehicles(allVehicles);
-                    } else {
-                        vehiclesGrid.innerHTML = '<div class="no-results">No vehicles currently available. Check back soon.</div>';
-                    }
+                    displayVehicles(allVehicles);
                 } catch (err) {
                     console.error("Error loading vehicles:", err);
                     vehiclesGrid.innerHTML = '<div class="error">Unable to load fleet. Please check connection.</div>';
@@ -790,100 +571,109 @@
 
             function displayVehicles(vehicles) {
                 vehiclesGrid.innerHTML = '';
-                
                 if (vehicles.length === 0) {
-                    vehiclesGrid.innerHTML = '<div class="no-results">No vehicles match your filters.</div>';
+                    vehiclesGrid.innerHTML = '<div style="grid-column: 1/-1; text-align: center; color: var(--text-secondary);">No vehicles match your search.</div>';
                     return;
                 }
 
                 vehicles.forEach(vehicle => {
                     const rateValue = vehicle.rate ? parseInt(String(vehicle.rate).replace(/\D/g, '')) : 0;
-                    const whatsappMsg = encodeURIComponent(`Hi Z1Cars, I am interested in booking the ${vehicle.name} (Driver included).`);
-                    
+                    const whatsappMsg = encodeURIComponent(`Hi Z1Cars, I am interested in booking the ${vehicle.name}.`);
+
                     const card = document.createElement('div');
-                    card.className = 'vehicle-card animated-card'; 
+                    card.className = 'vehicle-card fade-in-up';
                     card.innerHTML = `
-                        <div class="driver-badge"><i class="fas fa-user-check"></i> Driver Included</div>
                         <div class="vehicle-image">
-                            <img src="${vehicle.image}" alt="${vehicle.name}" onerror="this.src='https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=1000&auto=format&fit=crop'">
+                            <img src="${vehicle.image}" alt="${vehicle.name}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=1000&auto=format&fit=crop'">
                         </div>
                         <div class="vehicle-info">
                             <h3 class="vehicle-title">${vehicle.name}</h3>
-                            <div class="vehicle-specs">
-                                <div class="spec-item">
-                                    <i class="fas fa-calendar"></i>
-                                    <span>${vehicle.year || '2023'}</span>
-                                </div>
-                                <div class="spec-item">
-                                    <i class="fas fa-car"></i>
-                                    <span>${vehicle.type}</span>
-                                </div>
-                                <div class="spec-item">
-                                    <i class="fas fa-star"></i>
-                                    <span>${vehicle.brand}</span>
-                                </div>
-                            </div>
-                            <div class="price-tag">
-                                ₹${rateValue.toLocaleString()} 
-                                <span class="price-sub"><i class="fas fa-check-circle"></i> per day + Driver Bata</span>
-                            </div>
+                            <div class="vehicle-type">${vehicle.brand} • ${vehicle.type}</div>
+                            <div class="price-tag">₹${rateValue.toLocaleString()} <span>/ day + Bata</span></div>
                             <div class="vehicle-actions">
-                                <a href="https://wa.me/919645822192?text=${whatsappMsg}" class="btn-card btn-card-whatsapp"><i class="fab fa-whatsapp"></i> Book Now</a>
-                                <a href="book.html?vehicle=${encodeURIComponent(vehicle.name)}" class="btn-card btn-card-primary">Details</a>
+                                <a href="book.html?vehicle=${encodeURIComponent(vehicle.name)}" class="btn-card btn-card-outline">Details</a>
+                                <a href="https://wa.me/919645822192?text=${whatsappMsg}" class="btn-card btn-card-primary">Book Now</a>
                             </div>
                         </div>
                     `;
                     vehiclesGrid.appendChild(card);
+                    setTimeout(() => {
+                        if (typeof window.observer !== 'undefined') window.observer.observe(card);
+                    }, 50);
                 });
             }
 
-            // Filtering Logic
             function filterVehicles() {
                 const searchTerm = searchInput.value.toLowerCase();
                 const selectedBrand = brandFilter.value;
                 const selectedType = typeFilter.value;
-                const selectedPrice = priceFilter.value;
 
                 const filtered = allVehicles.filter(v => {
-                    const name = v.name || '';
+                    const name = (v.name || '').toLowerCase();
                     const brand = v.brand || '';
                     const type = v.type || '';
-                    const rate = v.rate ? parseInt(String(v.rate).replace(/\D/g, '')) : 0;
 
-                    const matchesSearch = name.toLowerCase().includes(searchTerm) || brand.toLowerCase().includes(searchTerm);
+                    const matchesSearch = name.includes(searchTerm) || brand.toLowerCase().includes(searchTerm);
                     const matchesBrand = selectedBrand === '' || brand === selectedBrand;
                     const matchesType = selectedType === '' || type === selectedType;
-                    
-                    let matchesPrice = true;
-                    if (selectedPrice) {
-                        if (selectedPrice === '0-20000') matchesPrice = rate < 20000;
-                        else if (selectedPrice === '20000-50000') matchesPrice = rate >= 20000 && rate < 50000;
-                        else if (selectedPrice === '50000-100000') matchesPrice = rate >= 50000 && rate < 100000;
-                        else if (selectedPrice === '100000') matchesPrice = rate >= 100000;
-                    }
-                    
-                    return matchesSearch && matchesBrand && matchesType && matchesPrice;
-                });
 
+                    return matchesSearch && matchesBrand && matchesType;
+                });
                 displayVehicles(filtered);
             }
 
-            // Event Listeners
             searchInput.addEventListener('input', filterVehicles);
             brandFilter.addEventListener('change', filterVehicles);
             typeFilter.addEventListener('change', filterVehicles);
-            priceFilter.addEventListener('change', filterVehicles);
-            
-            resetBtn.addEventListener('click', () => {
-                searchInput.value = '';
-                brandFilter.value = '';
-                typeFilter.value = '';
-                priceFilter.value = '';
-                displayVehicles(allVehicles);
-            });
 
-            // Initial Fetch
             fetchAllVehicles();
+
+            // Intersection Observer for scroll animations
+            window.observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            window.observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, window.observerOptions);
+
+            document.querySelectorAll('.fade-in-up').forEach(el => window.observer.observe(el));
+
+            // WebMCP: Expose site tools to AI agents via the browser
+            if (navigator.modelContext && navigator.modelContext.provideContext) {
+                navigator.modelContext.provideContext({
+                    tools: [
+                        {
+                            name: "searchFleet",
+                            description: "Search for available premium cars in the Z1CARS fleet.",
+                            inputSchema: {
+                                type: "object",
+                                properties: {
+                                    query: {
+                                        type: "string",
+                                        description: "The search term (e.g., 'Range Rover', 'SUV')"
+                                    }
+                                },
+                                required: ["query"]
+                            },
+                            execute: async (input) => {
+                                searchInput.value = input.query;
+                                filterVehicles();
+                                return {
+                                    result: `Filtered fleet for '${input.query}'. Check the page for results.`
+                                };
+                            }
+                        }
+                    ]
+                });
+            }
         });
     </script>
 </body>

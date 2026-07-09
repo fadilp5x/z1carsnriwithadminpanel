@@ -1,0 +1,7 @@
+{
+  "resource": "https://z1cars.in/api",
+  "authorization_servers": [
+    "https://z1cars.in"
+  ],
+  "scopes_supported": ["fleet:read", "booking:create"]
+}

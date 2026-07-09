@@ -1,0 +1,24 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://z1cars.in/api",
+      "service-desc": [
+        {
+          "href": "https://z1cars.in/openapi.json",
+          "type": "application/vnd.oai.openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://z1cars.in/docs/api",
+          "type": "text/html"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://z1cars.in/api/health"
+        }
+      ]
+    }
+  ]
+}

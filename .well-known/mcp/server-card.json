@@ -1,0 +1,14 @@
+{
+  "serverInfo": {
+    "name": "Z1CARS MCP Server",
+    "version": "1.0.0"
+  },
+  "transport": {
+    "type": "sse",
+    "endpoint": "https://z1cars.in/mcp/sse"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": true
+  }
+}
