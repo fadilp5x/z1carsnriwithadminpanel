@@ -1,14 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KLW8LVKG');</script>
+<!-- End Google Tag Manager -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Z1CARS Admin Panel</title>
+    <meta name="description" content="Premium driver-driven car rentals in Kerala tailored for UAE/GCC NRIs. Experience luxury service with our Range Rover, BMW, and Mercedes fleet. Trusted, professional, and reliable.">
+    <meta name="keywords" content="driver car rental kerala, luxury car rental kochi, nri car rental, wedding car kerala, airport pickup kochi, rent a car with driver kerala, premium car rental, Z1CARS">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Z1CARS Admin Panel">
+    <meta property="og:description" content="Premium driver-driven car rentals in Kerala tailored for UAE/GCC NRIs. Experience luxury service with our Range Rover, BMW, and Mercedes fleet. Trusted, professional, and reliable.">
+    <meta property="og:image" content="https://i.ibb.co/m5tLzmgj/DEF-110-26-MY-EXTERIOR-25052025-01.webp">
+    <meta property="og:url" content="https://z1cars.in/">
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Z1CARS Admin Panel">
+    <meta name="twitter:description" content="Premium driver-driven car rentals in Kerala tailored for UAE/GCC NRIs. Experience luxury service with our Range Rover, BMW, and Mercedes fleet. Trusted, professional, and reliable.">
+    <meta name="twitter:image" content="https://i.ibb.co/m5tLzmgj/DEF-110-26-MY-EXTERIOR-25052025-01.webp">
 
     <!-- ADDED: PWA Manifest and Theme Color -->
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#B99768">
-    
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -77,7 +98,7 @@
         .status-confirmed { background-color: #d1fae5; color: #065f46; }
         .status-completed { background-color: #f3f4f6; color: #4b5563; }
         .status-canceled { background-color: #fee2e2; color: #991b1b; }
-        
+
         /* --- ADDED: PWA Install Button Styles --- */
         .pwa-install-section { padding-top: 1.5rem; margin-top: auto; border-top: 1px solid rgba(255,255,255,0.1); }
         .pwa-install-section h3 { font-size: 0.9rem; font-weight: 600; color: var(--gold-accent); text-align: center; margin-bottom: 1rem; }
@@ -87,7 +108,7 @@
         .pwa-btn i { font-size: 1.2rem; margin-right: 0.8rem; width: 20px; text-align: center; }
         #ios-install-prompt { display: none; background-color: #007aff; color: white; padding: 1.5rem; border-radius: 8px; text-align: center; }
         #ios-install-prompt p { margin-bottom: 1rem; }
-        
+
         /* --- ADDED: Mobile Responsive Styles --- */
         .mobile-header { display: none; }
         @media (max-width: 768px) {
@@ -105,12 +126,16 @@
     </style>
 </head>
 <body>
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KLW8LVKG"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
     <div id="notification"></div>
 
     <section id="login-section">
         <div class="login-card">
-            <img src="https://z1cars.in/logorembg.png" alt="Z1CRAS Logo">
+            <img src="https://z1cars.in/logorembg.png" alt="Z1CARS Logo">
             <h1>Command Center</h1>
             <p>Please sign in to manage your fleet.</p>
             <form id="login-form">
@@ -132,13 +157,13 @@
 
         <div class="admin-layout">
             <aside class="sidebar" id="sidebar">
-                <div class="sidebar-header"><img src="https://z1cars.in/logorembg.png" alt="Z1CRAS Logo"><h2>Z1CARS</h2></div>
+                <div class="sidebar-header"><img src="https://z1cars.in/logorembg.png" alt="Z1CARS Logo"><h2>Z1CARS</h2></div>
                 <nav class="sidebar-nav">
                     <a href="#" id="nav-dashboard" class="active"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
                     <a href="#" id="nav-fleet"><i class="fas fa-car"></i> Manage Fleet</a>
                     <a href="#" id="nav-bookings"><i class="fas fa-calendar-check"></i> Bookings</a>
                 </nav>
-                
+
                 <!-- MODIFIED: Sidebar footer structure to include PWA section -->
                 <footer class="sidebar-footer">
                     <div class="pwa-install-section">
@@ -234,7 +259,7 @@
             </form>
         </div>
     </div>
-    
+
     <script src="config.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => {
@@ -283,7 +308,7 @@
             if (isIos() && !window.navigator.standalone) {
                 if(iosInstallBtn) iosInstallBtn.style.display = 'flex';
             }
-            
+
             if(iosInstallBtn) {
                 iosInstallBtn.addEventListener('click', () => {
                     if(iosInstallPrompt) {
@@ -307,7 +332,6 @@
                     overlay.classList.remove('show');
                 });
             }
-
 
             // --- ALL PREVIOUS CODE IS PRESERVED BELOW ---
             const loginSection = document.getElementById('login-section');
@@ -381,7 +405,7 @@
                 const email = document.getElementById('email').value;
                 const password = document.getElementById('password').value;
                 const { error } = await supabase.auth.signInWithPassword({ email, password });
-                if (error) { coreFunctions.showNotification('Invalid login credentials.', 'error'); } 
+                if (error) { coreFunctions.showNotification('Invalid login credentials.', 'error'); }
                 else { coreFunctions.checkUser(); }
             });
 
@@ -389,7 +413,7 @@
                 await supabase.auth.signOut();
                 coreFunctions.checkUser();
             });
-            
+
             navDashboard.addEventListener('click', (e) => { e.preventDefault(); coreFunctions.switchView('dashboard'); });
             navFleet.addEventListener('click', (e) => { e.preventDefault(); coreFunctions.switchView('fleet'); });
             navBookings.addEventListener('click', (e) => { e.preventDefault(); coreFunctions.switchView('bookings'); });
@@ -449,7 +473,7 @@
                 },
                 handleToggleMaintenance: async (id, is_live) => {
                     const { error } = await supabase.from('vehicles').update({ is_live }).eq('id', id);
-                    if(error) { coreFunctions.showNotification('Failed to update status.', 'error'); fleetFunctions.fetchVehicles(); } 
+                    if(error) { coreFunctions.showNotification('Failed to update status.', 'error'); fleetFunctions.fetchVehicles(); }
                     else { coreFunctions.showNotification(`Vehicle is now ${is_live ? 'live' : 'in maintenance'}.`); dashboardFunctions.fetchDashboardStats(); }
                 },
                 handleDeleteVehicle: async (id, imageUrl) => {
@@ -516,17 +540,17 @@
                 },
                 handleStatusChange: async (bookingId, newStatus) => {
                     const { error } = await supabase.from('bookings').update({ status: newStatus }).eq('id', bookingId);
-                    if (error) { coreFunctions.showNotification(`Failed to update status: ${error.message}`, 'error'); bookingFunctions.fetchBookings(); } 
+                    if (error) { coreFunctions.showNotification(`Failed to update status: ${error.message}`, 'error'); bookingFunctions.fetchBookings(); }
                     else { coreFunctions.showNotification('Booking status updated successfully.'); bookingFunctions.fetchBookings(); }
                 }
             };
-            
+
             [...document.querySelectorAll('#add-vehicle-btn-dash, #add-vehicle-btn-fleet')].forEach(btn => btn.addEventListener('click', modalFunctions.openModalForCreate));
             closeModalBtn.addEventListener('click', () => modal.style.display = 'none');
             window.addEventListener('click', (event) => { if (event.target == modal) { modal.style.display = 'none'; } });
             vehicleForm.addEventListener('submit', modalFunctions.handleFormSubmit);
             uploadBtn.addEventListener('click', uploadFunctions.handleImageUpload);
-            
+
             bookingTableBody.addEventListener('change', (e) => {
                 if (e.target.classList.contains('status-changer')) {
                     const bookingId = e.target.closest('tr').dataset.id;
@@ -540,4 +564,3 @@
     </script>
 </body>
 </html>
-

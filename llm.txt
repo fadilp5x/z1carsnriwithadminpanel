@@ -1,0 +1,47 @@
+# LLM.txt for Z1 Cars (z1cars.in)
+# Strategy: Allow AI models to crawl inventory and public content to drive leads,
+# while protecting sensitive backend/admin pages and managing server load.
+
+# OpenAI (ChatGPT Training Bot)
+User-Agent: gptbot
+Allow: /inventory/
+Allow: /cars/
+Allow: /blog/
+Allow: /contact/
+Allow: /about-us/
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Crawl-Delay: 5
+
+# OpenAI (ChatGPT Live Browsing - used when a user searches the web in real-time)
+User-Agent: chatgpt-user
+Allow: /
+Disallow: /admin/
+Disallow: /user/
+Disallow: /private/
+
+# Google Gemini / Search Generative Experience
+User-Agent: Google-Extended
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+# Anthropic (Claude)
+User-Agent: anthropic-ai
+Allow: /
+Disallow: /admin/
+Disallow: /checkout/
+
+# Perplexity AI (Highly critical for search-based AI leads)
+User-Agent: PerplexityBot
+Allow: /
+Disallow: /admin/
+
+# General fallback for all other AI agents
+User-Agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /user-dashboard/
+Crawl-delay: 10
