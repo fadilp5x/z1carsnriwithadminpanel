@@ -34,31 +34,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
     <!-- Schema.org Structured Data -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "CarRental",
-      "name": "Z1CARS",
-      "image": "https://z1cars.in/logo.png",
-      "@id": "https://z1cars.in/",
-      "url": "https://z1cars.in/",
-      "telephone": "+919645822192",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Kochi",
-        "addressRegion": "Kerala",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 9.931233,
-        "longitude": 76.267303
-      },
-      "priceRange": "₹₹₹",
-      "description": "Premium Driver-Driven Car Rentals in Kerala for NRIs.",
-      "areaServed": "Kerala"
-    }
-    </script>
+
 
     <link rel="icon" type="image/x-icon" href="/favicon/favicon.ico">
     <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
@@ -351,6 +327,55 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .loading { grid-column: 1 / -1; text-align: center; padding: 4rem; color: var(--text-secondary); }
         .error { grid-column: 1 / -1; text-align: center; padding: 4rem; color: #ff3b30; }
     </style>
+<script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CarRental",
+      "name": "Z1CARS",
+      "image": "https://z1cars.in/logo.png",
+      "@id": "https://z1cars.in/",
+      "url": "https://z1cars.in/",
+      "telephone": "+919645822192",
+      "email": "z1cardeals@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kochi",
+        "addressRegion": "Kerala",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 9.931233,
+        "longitude": 76.267303
+      },
+      "priceRange": "₹₹₹",
+      "description": "Premium Driver-Driven Car Rentals in Kerala tailored for UAE/GCC NRIs. Offering Range Rover, BMW, Mercedes, and Toyota Innova.",
+      "areaServed": [
+        {
+          "@type": "State",
+          "name": "Kerala"
+        },
+        {
+          "@type": "City",
+          "name": "Kochi"
+        },
+        {
+          "@type": "City",
+          "name": "Trivandrum"
+        },
+        {
+          "@type": "City",
+          "name": "Calicut"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+919645822192",
+        "contactType": "customer service",
+        "availableLanguage": ["English", "Malayalam"]
+      }
+    }
+    </script>
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
@@ -368,6 +393,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <nav>
                 <ul class="nav-links">
                     <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About & FAQ</a></li>
                     <li><a href="#fleet-section">Fleet</a></li>
                     <li><a href="services.html">Services</a></li>
                     <li><a href="contact.html">Contact</a></li>
@@ -514,6 +540,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <h3>Quick Links</h3>
                     <div class="footer-links">
                         <a href="index.html">Home</a>
+                        <a href="about.html">About & FAQ</a>
                         <a href="#fleet-section">Our Fleet</a>
                         <a href="services.html">Services</a>
                     </div>
