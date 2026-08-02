@@ -224,3 +224,12 @@ function deleteStoredFormSubmission(id) {
       });
     });
 }
+
+// Export for testing
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = {
+    openIndexedDB,
+    getStoredFormSubmissions,
+    deleteStoredFormSubmission
+  };
+}
