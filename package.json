@@ -1,0 +1,25 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "admin.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fadilp5x/z1carsnriwithadminpanel.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/fadilp5x/z1carsnriwithadminpanel/issues"
+  },
+  "homepage": "https://github.com/fadilp5x/z1carsnriwithadminpanel#readme",
+  "devDependencies": {
+    "fake-indexeddb": "^6.2.5",
+    "jest": "^30.4.2"
+  }
+}
